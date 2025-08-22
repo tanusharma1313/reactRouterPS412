@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/reactRouterPS412/static/css/main.bd2bace5.css",
+    "main.js": "/reactRouterPS412/static/js/main.55566cda.js",
+    "static/js/453.63d1e0a2.chunk.js": "/reactRouterPS412/static/js/453.63d1e0a2.chunk.js",
+    "index.html": "/reactRouterPS412/index.html",
+    "main.bd2bace5.css.map": "/reactRouterPS412/static/css/main.bd2bace5.css.map",
+    "main.55566cda.js.map": "/reactRouterPS412/static/js/main.55566cda.js.map",
+    "453.63d1e0a2.chunk.js.map": "/reactRouterPS412/static/js/453.63d1e0a2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bd2bace5.css",
+    "static/js/main.55566cda.js"
+  ]
+}
